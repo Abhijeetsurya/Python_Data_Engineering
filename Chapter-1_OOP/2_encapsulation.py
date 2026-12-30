@@ -7,7 +7,7 @@ class MyClass:
     # constructor
     def __init__(self, dynamic_var1, dynamic_var2, dynamic_var3):
         self.dynamic_var1 = dynamic_var1  # Public Variable
-        self.__dynamic_var2 = dynamic_var2  # Private Variable use __ to create private variable
+        self.__dynamic_var2 = dynamic_var2  # Private Variable use __ to create private variable, we cannot change this
         self._dynamic_var3 = dynamic_var3  # Protected variable use _ to create protected variable
 
     # class methods
@@ -16,6 +16,9 @@ class MyClass:
 
     def myfunc2(self):
         print(f"Hello {self.__dynamic_var2}")
+
+    def myfunc3(self):
+            print(f"Hello {self.__dynamic_var3}")
 
 obj = MyClass("Abhijeet", "Suryawanshi", "Data")
 obj.dynamic_var1 = "pqr"
